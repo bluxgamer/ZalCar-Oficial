@@ -5,5 +5,10 @@ aqui en esta pagina podreis ver proyectos y mas cosas sobre ZalCar.
 
 # PROJECTOS
 
-[Gore box](https://google.com)
+[Gore box](https://brown-neilla-72.tiiny.site/)
 - juego triple con gore, esos tres juegos son sand-box, doom y plataformer 2d
+[Gore box kids](https://sites.google.com/view/arcade-box-gore-box-kids/full-page-embed)
+- triple juego sin gore en el que tenemos los mismos titulares anteriores pero desensangrentados
+
+[Anime-flix](https://sites.google.com/view/ani-meflix/inicio)
+- informacion en la web
