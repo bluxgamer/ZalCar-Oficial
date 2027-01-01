@@ -13,3 +13,6 @@ aqui en esta pagina podreis ver proyectos y mas cosas sobre ZalCar.
 ------------------------------------------------------------------------
 [Anime-flix](https://sites.google.com/view/ani-meflix/inicio)
 - informacion en la web
+-----------------------------------------------------------------------
+[Estudio 98](https://sites.google.com/view/estudio-98/full-page-embed)
+-un editor simple pero gratuito, con el clasico estilo de windows 98
